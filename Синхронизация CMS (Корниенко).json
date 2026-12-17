@@ -14,7 +14,7 @@
     },
     {
       "parameters": {
-        "url": "http://77.67.89.207:8080/cms/spares",
+        "url": "http://92.255.174.57:8080/cms/spares",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpBasicAuth",
         "sendQuery": true,
@@ -126,7 +126,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://77.67.89.207:8080/auth/token",
+        "url": "http://92.255.174.57:8080/auth/token",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "{\n  \"username\": \"student18\",\n  \"password\": \"UA8}0qPKz-[+\"\n}",
@@ -144,7 +144,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://77.67.89.207:8080/report/csv",
+        "url": "http://92.255.174.57:8080/report/csv",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -244,7 +244,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "80a892da-4eb7-47f1-929e-c9d36df7574f",
+  "versionId": "0658ac73-ee3d-4847-be3b-1b0073524a24",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "2896f0b7c62350216c20af4c8c6f9495c05f925c209dd0a65c78529af0d0c5c6"
